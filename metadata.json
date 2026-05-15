@@ -1,0 +1,6 @@
+{
+  "name": "SipTrack AI",
+  "description": "AI-powered sugar consumption tracker and health companion for Malaysian youth.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI Drink Scanning", "Sugar Tracker", "Personalized Recommendations", "Gamified Challenges", "AI Chat Assistant"]
+}
